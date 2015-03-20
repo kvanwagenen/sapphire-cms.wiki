@@ -9,3 +9,4 @@
   * Associate blocks with website(s)
 6. Blocks can be pre-cached in every full page request
 7. Block layout dependencies can be returned in a single request with the block
+8. Authentication
