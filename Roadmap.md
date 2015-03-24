@@ -11,3 +11,4 @@
 * Block layout dependencies can be returned in a single request with the block
 * Authentication
 * Permissions
+* Auto-reload clients on publish
