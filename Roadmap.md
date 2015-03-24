@@ -1,4 +1,3 @@
-* spInclude with layouts
 * Plugin architecture
 * Integrate with ui-router
   * Routes with parameters
