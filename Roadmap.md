@@ -4,6 +4,7 @@
   * Routes with state?
 * Blocks have parent block (prepend parent slug to child slug)
 * Blocks can be marked as templates?
+* Preview unpublished blocks
 * Websites model
   * Have host value
   * Associate blocks with website(s)
