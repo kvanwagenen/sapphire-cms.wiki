@@ -1,5 +1,6 @@
 * Scroll to top on path change
 * Plugin architecture
+* Block aliases
 * Blocks can be pre-cached in every full page request
 * Block layout dependencies can be returned in a single request with the block
 * Authentication
